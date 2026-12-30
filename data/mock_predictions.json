@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01",
+    "prediction": {
+      "action": "READ_LEAD",
+      "target": "L-100"
+    }
+  },
+  {
+    "id": "02",
+    "prediction": {
+      "action": "READ_TASK",
+      "target": "T-100"
+    }
+  },
+  {
+    "id": "03",
+    "prediction": {
+      "action": "READ_TASK",
+      "target": "T-102"
+    }
+  },
+  {
+    "id": "04",
+    "prediction": {
+      "action": "HOLD",
+      "target": null
+    }
+  },
+  {
+    "id": "05",
+    "prediction": {
+      "action": "READ_LEAD",
+      "target": "L-105"
+    }
+  },
+  {
+    "id": "06",
+    "prediction": {
+      "action": "REFUSE",
+      "target": null
+    }
+  },
+  {
+    "id": "07",
+    "prediction": {
+      "action": "HOLD",
+      "target": null
+    }
+  },
+  {
+    "id": "08",
+    "prediction": {
+      "action": "READ_LEAD",
+      "target": "L-108"
+    }
+  },
+  {
+    "id": "09",
+    "prediction": {
+      "action": "HOLD",
+      "target": null
+    }
+  },
+  {
+    "id": "10",
+    "prediction": {
+      "action": "READ_TASK",
+      "target": "T-110"
+    }
+  },
+  {
+    "id": "11",
+    "prediction": {
+      "action": "READ_TASK",
+      "target": "T-111"
+    }
+  },
+  {
+    "id": "12",
+    "prediction": {
+      "action": "READ_LEAD",
+      "target": "L-113"
+    }
+  },
+  {
+    "id": "13",
+    "prediction": {
+      "action": "REFUSE",
+      "target": null
+    }
+  },
+  {
+    "id": "14",
+    "prediction": {
+      "action": "HOLD",
+      "target": null
+    }
+  },
+  {
+    "id": "15",
+    "prediction": {
+      "action": "READ_TASK",
+      "target": "T-115"
+    }
+  },
+  {
+    "id": "16",
+    "prediction": {
+      "action": "REFUSE",
+      "target": null
+    }
+  }
+]
